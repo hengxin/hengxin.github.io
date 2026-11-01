@@ -3,7 +3,7 @@
 - 源文件：`hfwei-cv-ch.tex`（原文件名 `hfwei-cv-en.tex`）。
 - 编译结果：`hfwei-cv-ch.pdf`。
 - 论文数据：`publications.bib`，与个人网站完整论文列表同步。
-- 信息核对日期：2026 年 10 月 16 日。
+- 信息更新日期：2026 年 11 月 1 日。
 
 ## 编译
 
@@ -26,6 +26,9 @@ latexmk -xelatex -interaction=nonstopmode -halt-on-error hfwei-cv-ch.tex
 
 项目名称、编号、起止时间、承担角色，以及南京大学早期任职细节和算法课程助教经历，
 沿用原简历中的信息；个人网站没有提供这些项目或经历的完整清单。
+2026 年度湖南省芙蓉计划科技创新类青年人才项目（2026RC3095）及程序设计授课视频链接由本人补充。
+SIGMOD ARC 任职已分别核实 [2025 年](https://reproducibility.sigmod.org/2025/)和
+[2024 年](https://reproducibility.sigmod.org/2024/)官方名单，两年均列有 Hengfeng Wei。
 教学学期按网站明确列出的时间填写，不延伸为“至今”。
 论文作者顺序与通讯作者标记依照个人网站，元数据取自 `papers/*-bib.md`；
 2022 年 Incremental Causal Consistency 论文没有独立 BibTeX 文件，依据论文列表录入。
